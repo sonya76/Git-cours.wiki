@@ -1,39 +1,47 @@
-**changer de branche avant de faire push**    
-Ceppic@peuplier02 MINGW64 /c/xampp/htdocs/php_cours (heure)   
-$ git checkout main
- 
-**je fusionne avec un merge les deux branch**    
-Ceppic@peuplier02 MINGW64 /c/xampp/htdocs/php_cours (main)    
-$ git merge heure      
+**git branch**   nom de la nouvelle branche  
+**git switch** nom de la nouvelle branche    
+**git checkout** nom de la nouvelle branche    
+**git checkout -b** nom de la nouvelle branche    
 
-**on vérifie que l'on est bien placé sur la branch main**   
+***
+
+
+### **Changer de branche avant de faire push**    
+Ceppic@peuplier02 MINGW64 /c/xampp/htdocs/php_cours (heure)   
+**$ git checkout** main
+ 
+### **Je fusionne avec un merge les deux branch**    
+Ceppic@peuplier02 MINGW64 /c/xampp/htdocs/php_cours (main)    
+**$ git merge** heure      
+
+### **On vérifie que l'on est bien placé sur la branch main**   
 Ceppic@peuplier02 MINGW64 /c/xampp/htdocs/php_cours (main)   
-$ git branch   
+**$ git branch**   
   heure   
 * main   
 
-**supprimer la branch heure**   
+### **Supprimer la branch heure**   
 Ceppic@peuplier02 MINGW64 /c/xampp/htdocs/php_cours (main)   
-$ git branch -D heure    
+**$ git branch -D **heure    
 Deleted branch heure (was 69f873a).   
 
-**je fais le push bien sur la branch main**   
+### **Je fais le push bien sur la branch main**   
 Ceppic@peuplier02 MINGW64 /c/xampp/htdocs/php_cours (main)    
-$ git push   
+**$ git push**   
 
-**vérifier que la branche heure est bien supprimée**   
+### **Vérifier que la branche heure est bien supprimée**   
 Ceppic@peuplier02 MINGW64 /c/xampp/htdocs/php_cours (main)
-$ git branch 
+**$ git branch** 
 * main
 
 
 ***
-**push sur le serveur distant**
-git add *
-git commit 
-git push -u origin nom branch
+### **push sur le serveur distant**
+**git add ***
+**git commit** -m"texte descriptif"
+**git push -u origin** nom branch
 
 *** 
-**récupère la branche et son contenu**
+### **Récupérer la branche et son contenu**
 
-$ git checkout travaux
+**$ git checkout** travaux
