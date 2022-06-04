@@ -5,7 +5,7 @@
 Le but de **checkout** est de mettre à jour le répertoire de travail ou de changer de branches.  
 **git checkout** nom de la nouvelle branche    
  
-Permet de créer une nouvelle branche et se placer directement dessus.   ![Gestion des branches](C:\CEPPIC\cours\git\illustrations\01 Git branch.svg)
+Permet de créer une nouvelle branche et se placer directement dessus.   
 **git checkout -b** nom de la nouvelle branche  
 
 **switch** permet de changer de branches    
