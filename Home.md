@@ -1,5 +1,8 @@
-**Git - logiciel de gestion de versions décentralisé**
+### Git - Son histoire    
 ***
+
+**Git - logiciel de gestion de versions décentralisé**
+
 **Première version** :  7 avril 2005    
 **Dernière version** : 2.36.1 (6 mai 2022)
 
