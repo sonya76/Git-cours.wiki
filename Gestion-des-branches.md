@@ -1,4 +1,4 @@
-[Gestion des branches](C:\CEPPIC\cours\git\illustrations\01 Git branch.svg)
+
 **Créer une branch**    
 **git branch**   nom de la nouvelle branche    
 
