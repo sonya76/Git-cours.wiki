@@ -45,7 +45,7 @@ Ceppic@peuplier02 MINGW64 /c/xampp/htdocs/php_cours (main)
 ***
 ### **push sur le serveur distant**
 **git add ***
-**git commit** -m"texte descriptif"
+**git commit** -m"texte descriptif"    
 **git push -u origin** nom branch
 
 *** 
